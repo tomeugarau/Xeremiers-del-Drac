@@ -59,6 +59,7 @@ Jota des Llargos | Jota
 Jota des Curts | Jota
 Nans de Tarragona | Popular catalana
 Cantiga
+Colorins | Jota
 
 
 # Repertori passacarrers
