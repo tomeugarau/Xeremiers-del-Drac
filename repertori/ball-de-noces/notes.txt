@@ -1,0 +1,12 @@
+títol: Ball de Noces
+etiquetes:
+
+Sol fa mi re do si do re mi fa re la sol mi
+Sol fa mi re do si do re mi fa re mi do
+x2
+
+Mi fa sol do’ si’ la sol la sol
+Mi fa sol la sol fa mi re do
+x2
+-- Per acabar
+Sol la si do’

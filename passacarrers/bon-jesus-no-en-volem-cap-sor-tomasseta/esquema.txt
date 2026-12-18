@@ -1,0 +1,19 @@
+títol: Bon Jesús - No en volem cap - Sor Tomasseta ska
+descripció: Mescla de cançons tradicionals mallorquines
+ordre: 1
+
+// ─────────────────────────────────────────────────────────
+//  Exemple d'esquema. Canvia el text com vulguis.
+//  · Les línies que comencen per un número (1. 2. 3.) són les peces,
+//    en ordre. Si el nom coincideix amb una cançó del repertori,
+//    a la web s'hi podrà tocar per obrir-ne les notes.
+//  · Després de | pots posar un comentari (voltes, qui comença...).
+//  · # Títol = un apartat nou. La resta són paràgrafs normals.
+// ─────────────────────────────────────────────────────────
+
+# Ordre
+
+1. El Bon Jesús | dues voltes senceres
+2. Plou i Fa Sol / No En Volem Cap | enllaçam començant amb la segona veu, molt poc a poc. Anam accelerant i canviam a la primera veu.
+3. Sor Tomasseta Ska | per acabar, amb marxa. Canviam el ritme de la segona part a 3/4 perquè soni més patxanguera.
+

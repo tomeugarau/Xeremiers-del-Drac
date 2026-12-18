@@ -1,0 +1,14 @@
+títol: Colorins
+etiquetes: Jota
+
+Do re mi fa re mi
+Re do mi mi fa re
+Si do re mi re
+Si do re si fa si re do
+x2
+
+Sol mi do mi re do
+La la la la la si la sol fa
+Fa mi re mi do re si
+Sol sol sol sol sol la sol fa mi
+x2

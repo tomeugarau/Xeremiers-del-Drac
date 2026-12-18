@@ -1,0 +1,14 @@
+títol: Dansa Basca
+etiquetes:
+
+Sol sol fa mi mi
+Re mi  fa re mi do
+Sol sol fa mi mi
+Re mi fa re do
+X2
+
+Re re re re re
+Sol fa mi re mi do
+Re re re re re
+Sol fa mi re do
+X2

@@ -1,0 +1,20 @@
+// ─────────────────────────────────────────────────────────
+//  Text de la pàgina «Qui som». Text provisional: canvia'l com vulguis.
+//  · Una línia en blanc separa els paràgrafs.
+//  · # Títol = un apartat nou.
+//  · - al principi d'una línia = punt d'una llista.
+//  · Les fotos que posis dins la carpeta qui-som/fotos surten a la pàgina,
+//    per ordre alfabètic del nom del fitxer (01.jpg, 02.jpg...).
+// ─────────────────────────────────────────────────────────
+
+Som un grup de joves de Sant Jordi que tocam instruments tradicionals, el flabiol i les xeremies. Tocam tant repertori clàssic com cançons occitanes i alguna cançó més moderna.
+
+# Els nostres instruments
+
+- **Flabiol**: n'hi ha molts de flabiolers, de totes les edats. És l'instrument amb què comença quasi tothom.
+- **Xeremies**: tenim un xeremier, i un parell més que n'estan aprenent.
+- **Tamborí**: acompanya el flabiol i marca el ritme.
+
+# On ens podeu sentir
+
+Sonam a actes com el pregó de les festes, l'arribada del patge reial o la cavalcada dels Reis. Sobretot, però, animam les festes del poble amb passacarrers al llarg de tot l'any, i sonam als foguerons.

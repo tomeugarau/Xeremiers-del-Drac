@@ -1,0 +1,14 @@
+títol: Cantiga
+etiquetes:
+
+Re la la sol fa fa sol la
+Re re la la sol fa mi re fa
+Re la la sol fa fa sol la
+Re re la la sol fa mi re do re
+x2
+
+La si’ do’ la si’ do’ si’ la
+Sol la la si’ la sol fa sol fa
+La si’ do’ la si’ do’ si’ la
+Sol la la si’ la sol fa mi re do re
+x2
