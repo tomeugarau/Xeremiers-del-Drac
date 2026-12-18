@@ -1,7 +1,7 @@
 // Service worker: primer prova la xarxa (sempre la darrera versió) i, si no
 // hi ha cobertura, serveix la còpia guardada. Així la web es pot consultar
 // enmig d'un passacarrers encara que no hi hagi internet.
-const CACHE = "xd-v2";
+const CACHE = "xd-v3";
 const BASE = ["./", "index.html", "estil.css", "app.js", "dades.js", "img/flabiol.svg", "img/lletres.svg", "img/lletres_horitzontal.svg", "fonts/lletra_xeremia.ttf"];
 
 self.addEventListener("install", e => {
@@ -23,7 +23,8 @@ self.addEventListener("fetch", e => {
   // dades.js es demana amb ?v=…: es guarda sense el paràmetre
   const key = sameOrigin && url.pathname.endsWith("/dades.js") ? new Request(url.origin + url.pathname) : req;
   e.respondWith(
-    fetch(req).then(res => {
+    // cache: "no-cache" = pregunta sempre al servidor si hi ha versió nova (no fa servir la còpia de 10 minuts del navegador)
+    fetch(req, sameOrigin ? { cache: "no-cache" } : undefined).then(res => {
       if (res.ok || res.type === "opaque") { const copy = res.clone(); caches.open(CACHE).then(c => c.put(key, copy)); }
       return res;
     }).catch(() => caches.match(key, { ignoreSearch: sameOrigin }).then(r => r || caches.match("index.html")))
