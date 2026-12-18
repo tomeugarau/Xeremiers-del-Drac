@@ -33,8 +33,15 @@
   --tabbar-h: 0px;
   color-scheme: light;
 }
+/* Mode fosc: el tria el botó de la barra superior (data-theme) o, si no s'ha tocat mai, el mòbil */
+:root[data-theme="dark"] {
+    --bg: #161412; --surface: #201d1a; --ink: #efe8dc; --muted: #a89e92; --line: #34302b;
+    --accent: #7fc19f; --accent-ink: #10201a; --accent-soft: #1f332a;
+    --ochre: #e0b35f; --ochre-soft: #3a2f1c;
+    color-scheme: dark;
+}
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg: #161412; --surface: #201d1a; --ink: #efe8dc; --muted: #a89e92; --line: #34302b;
     --accent: #7fc19f; --accent-ink: #10201a; --accent-soft: #1f332a;
     --ochre: #e0b35f; --ochre-soft: #3a2f1c;
@@ -84,7 +91,13 @@ main:focus { outline: none; }
 .topbar-in { height: var(--topbar-h); max-width: var(--wrap); margin: 0 auto; padding-inline: var(--pad); display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .topbar-logo { color: var(--ink); display: block; width: clamp(180px, 22vw, 250px); transition: opacity .25s, transform .25s; }
 .is-home .topbar:not(.scrolled) .topbar-logo { opacity: 0; transform: translateY(-6px); pointer-events: none; }
+.topbar-right { display: flex; align-items: center; gap: .5rem; }
 .topnav { display: flex; gap: .25rem; }
+.theme-btn { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 50%; border: 1.5px solid var(--line); background: transparent; color: var(--ink); cursor: pointer; transition: background .15s; }
+.theme-btn:hover { background: var(--line); }
+.theme-btn svg { width: 1.2rem; height: 1.2rem; fill: currentColor; }
+.theme-btn .sun, :root[data-theme="dark"] .theme-btn .moon { display: none; }
+:root[data-theme="dark"] .theme-btn .sun { display: block; }
 .topnav a { color: var(--ink); text-decoration: none; font-weight: 600; padding: .5rem .9rem; border-radius: 999px; transition: background .15s; }
 .topnav a:hover { background: var(--line); }
 .topnav a[aria-current="page"] { background: var(--ink); color: var(--bg); }
@@ -93,7 +106,9 @@ main:focus { outline: none; }
 .tabbar { display: none; }
 @media (max-width: 760px) {
   .topnav { display: none; }
-  .topbar-in { justify-content: center; }
+  .topbar-in { justify-content: center; position: relative; }
+  .topbar-right { position: absolute; right: max(12px, env(safe-area-inset-right, 0px)); top: 50%; translate: 0 -50%; }
+  .theme-btn { width: 2.4rem; height: 2.4rem; }
   .topbar-logo { width: min(220px, 62vw); }
   .tabbar {
     display: grid; grid-template-columns: repeat(4, 1fr);

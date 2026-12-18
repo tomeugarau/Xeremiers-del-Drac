@@ -1,7 +1,7 @@
 // Service worker: primer prova la xarxa (sempre la darrera versió) i, si no
 // hi ha cobertura, serveix la còpia guardada. Així la web es pot consultar
 // enmig d'un passacarrers encara que no hi hagi internet.
-const CACHE = "xd-v1";
+const CACHE = "xd-v2";
 const BASE = ["./", "index.html", "estil.css", "app.js", "dades.js", "img/flabiol.svg", "img/lletres.svg", "img/lletres_horitzontal.svg", "fonts/lletra_xeremia.ttf"];
 
 self.addEventListener("install", e => {

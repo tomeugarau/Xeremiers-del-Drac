@@ -410,6 +410,27 @@ addEventListener("hashchange", route);
   document.head.appendChild(s);
 })();
 
+/* ── Botó de mode clar / fosc ── */
+(function themeToggle() {
+  const root = document.documentElement, btn = document.getElementById("theme-btn");
+  const apply = t => {
+    root.dataset.theme = t;
+    document.getElementById("theme-color").content = t === "dark" ? "#161412" : "#f6efe2";
+    btn.setAttribute("aria-label", t === "dark" ? "Canvia a mode clar" : "Canvia a mode fosc");
+  };
+  apply(root.dataset.theme === "dark" ? "dark" : "light");
+  btn.addEventListener("click", () => {
+    const t = root.dataset.theme === "dark" ? "light" : "dark";
+    apply(t);
+    try { localStorage.setItem("tema", t); } catch {}
+  });
+  // Si mai s'ha tocat el botó, segueix el mode del mòbil quan canvia
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", e => {
+    let saved = null; try { saved = localStorage.getItem("tema"); } catch {}
+    if (!saved) apply(e.matches ? "dark" : "light");
+  });
+})();
+
 /* Web «instal·lable» i consultable sense cobertura */
 if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
   addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
